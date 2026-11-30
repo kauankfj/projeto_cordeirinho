@@ -318,3 +318,13 @@ footer {
 
     font-size: 14px;
 }
+
+.link-footer a{
+    text-decoration: none;
+    color: #ab937a;
+}
+
+.link-footer a:hover{
+    text-decoration: none;
+    color: #695845;
+}

@@ -108,6 +108,7 @@ nav a{
 .sobre p {
     color: white;
     line-height: 1.5;
+    font-size: 20px;
 }
 
 /* RESPONSIVIDADE */
@@ -167,7 +168,7 @@ nav a{
 .historia-texto span {
     display: block;
 
-    font-size: 14px;
+    font-size: 20px;
     letter-spacing: 5px;
 
     color: #d99a32;
@@ -190,7 +191,7 @@ nav a{
 }
 
 .historia-texto p {
-    font-size: 16px;
+    font-size: 22px;
     line-height: 1.8;
     color: #eeeeee;
 }
@@ -228,6 +229,16 @@ footer {
     color: white;
 
     font-size: 14px;
+}
+
+.link-footer a{
+    text-decoration: none;
+    color: #ab937a;
+}
+
+.link-footer a:hover{
+    text-decoration: none;
+    color: #695845;
 }
 
 .termos{

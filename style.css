@@ -19,6 +19,7 @@ body {
 }
 
 
+
 /* ==================================================
    2. CABEÇALHO E NAVEGAÇÃO
 ================================================== */
@@ -270,6 +271,8 @@ nav a:hover {
     letter-spacing: 5px;
 
     color: #d99a32;
+
+    font-size: 20px;
 }
 
 .historia-texto h1 {
@@ -346,7 +349,7 @@ nav a:hover {
 
 .container p {
     color: #777777;
-    font-size: 16px;
+    font-size: 20px;
 }
 
 
@@ -408,7 +411,7 @@ nav a:hover {
 .info-prato p {
     color: #777777;
 
-    font-size: 14px;
+    font-size: 18px;
     line-height: 1.6;
 }
 
@@ -652,6 +655,15 @@ footer {
     font-size: 14px;
 }
 
+.link-footer a{
+    text-decoration: none;
+    color: #ab937a;
+}
+
+.link-footer a:hover{
+    text-decoration: none;
+    color: #695845;
+}
 
 /* ==================================================
    14. RESPONSIVIDADE - TABLETS
